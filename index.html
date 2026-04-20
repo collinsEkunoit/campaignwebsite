@@ -1,0 +1,644 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <title>Patrick Napion | Agenda for Turkana North MP 2027</title>
+  <!-- Google Fonts & simple reset -->
+  <link href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,300;14..32,400;14..32,600;14..32,700;14..32,800&display=swap" rel="stylesheet">
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: 'Inter', sans-serif;
+      background-color: #fefcf5;
+      color: #1e2a2f;
+      line-height: 1.5;
+      scroll-behavior: smooth;
+    }
+
+    .container {
+      max-width: 1280px;
+      margin: 0 auto;
+      padding: 0 1.5rem;
+    }
+
+    .btn {
+      display: inline-block;
+      background-color: #c4450c;
+      color: white;
+      font-weight: 600;
+      padding: 0.85rem 2rem;
+      border-radius: 40px;
+      text-decoration: none;
+      transition: all 0.3s ease;
+      border: none;
+      font-size: 1rem;
+      letter-spacing: 0.3px;
+      box-shadow: 0 4px 8px rgba(0,0,0,0.05);
+    }
+
+    .btn:hover {
+      background-color: #9e3500;
+      transform: translateY(-2px);
+      box-shadow: 0 10px 20px rgba(196, 69, 12, 0.2);
+    }
+
+    .btn-outline {
+      background: transparent;
+      border: 2px solid #c4450c;
+      color: #c4450c;
+      box-shadow: none;
+    }
+
+    .btn-outline:hover {
+      background: #c4450c;
+      color: white;
+      transform: translateY(-2px);
+    }
+
+    /* navbar */
+    .navbar {
+      background: white;
+      padding: 1rem 0;
+      box-shadow: 0 2px 15px rgba(0,0,0,0.03);
+      position: sticky;
+      top: 0;
+      z-index: 100;
+      border-bottom: 1px solid #f0e7db;
+    }
+
+    .nav-flex {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 1rem;
+    }
+
+    .logo h1 {
+      font-size: 1.5rem;
+      font-weight: 800;
+      letter-spacing: -0.3px;
+      background: linear-gradient(135deg, #1e4a2f, #c4450c);
+      background-clip: text;
+      -webkit-background-clip: text;
+      color: transparent;
+    }
+
+    .logo p {
+      font-size: 0.7rem;
+      font-weight: 500;
+      color: #c4450c;
+      letter-spacing: 1px;
+    }
+
+    .nav-links {
+      display: flex;
+      gap: 2rem;
+      align-items: center;
+      flex-wrap: wrap;
+    }
+
+    .nav-links a {
+      text-decoration: none;
+      font-weight: 600;
+      color: #2d3e3f;
+      transition: 0.2s;
+    }
+
+    .nav-links a:hover {
+      color: #c4450c;
+    }
+
+    /* hero */
+    .hero {
+      padding: 3rem 0 4rem 0;
+      background: linear-gradient(112deg, #fffaf2 0%, #fdf3e8 100%);
+    }
+
+    .hero-grid {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 2.5rem;
+    }
+
+    .hero-content {
+      flex: 1.2;
+    }
+
+    .hero-badge {
+      background: #e9e0d3;
+      display: inline-block;
+      padding: 0.3rem 1rem;
+      border-radius: 30px;
+      font-size: 0.75rem;
+      font-weight: 700;
+      color: #b43f0a;
+      margin-bottom: 1.2rem;
+    }
+
+    .hero-content h1 {
+      font-size: 3.2rem;
+      font-weight: 800;
+      line-height: 1.2;
+      margin-bottom: 1rem;
+      color: #1e2a2f;
+    }
+
+    .hero-highlight {
+      color: #c4450c;
+      border-bottom: 3px solid #ffcd94;
+    }
+
+    .hero-sub {
+      font-size: 1.2rem;
+      color: #4a5b5e;
+      margin-bottom: 2rem;
+      max-width: 90%;
+    }
+
+    .hero-image {
+      flex: 0.9;
+      background: #e7ddd0;
+      border-radius: 48px;
+      padding: 1rem;
+      text-align: center;
+      box-shadow: 0 25px 35px -12px rgba(0,0,0,0.1);
+    }
+
+    .avatar-placeholder {
+      background: #f5ede3;
+      border-radius: 36px;
+      padding: 2rem 1rem;
+      font-size: 6rem;
+      font-weight: 800;
+      color: #a85d2e;
+      text-transform: uppercase;
+      letter-spacing: 4px;
+      border: 2px dashed #d9b48b;
+    }
+
+    .avatar-placeholder span {
+      font-size: 1.2rem;
+      display: block;
+      font-weight: 500;
+      color: #4f3a28;
+    }
+
+    section {
+      padding: 4rem 0;
+    }
+
+    .section-title {
+      text-align: center;
+      font-size: 2.2rem;
+      font-weight: 700;
+      margin-bottom: 2.5rem;
+      color: #1e2a2f;
+      position: relative;
+    }
+
+    .section-title:after {
+      content: '';
+      display: block;
+      width: 70px;
+      height: 4px;
+      background: #c4450c;
+      margin: 0.8rem auto 0;
+      border-radius: 4px;
+    }
+
+    /* vision cards */
+    .cards-grid {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 2rem;
+      justify-content: center;
+    }
+
+    .card {
+      background: white;
+      border-radius: 28px;
+      padding: 2rem 1.8rem;
+      flex: 1;
+      min-width: 240px;
+      box-shadow: 0 12px 28px rgba(0, 0, 0, 0.05);
+      transition: all 0.25s;
+      border: 1px solid #f3ede5;
+    }
+
+    .card:hover {
+      transform: translateY(-6px);
+      box-shadow: 0 22px 32px rgba(0, 0, 0, 0.08);
+    }
+
+    .card-icon {
+      font-size: 2.5rem;
+      margin-bottom: 1rem;
+    }
+
+    .card h3 {
+      font-size: 1.7rem;
+      margin-bottom: 1rem;
+      font-weight: 700;
+    }
+
+    /* Agenda special for Turkana North people */
+    .agenda-showcase {
+      background: #fcf7ef;
+      border-radius: 48px;
+      padding: 2rem 2rem 2.5rem;
+      margin-top: 1rem;
+    }
+
+    .agenda-intro {
+      text-align: center;
+      max-width: 800px;
+      margin: 0 auto 2rem auto;
+      font-size: 1.2rem;
+      background: #fff6e8;
+      padding: 1.2rem;
+      border-radius: 60px;
+      color: #2d4a2e;
+      font-weight: 500;
+    }
+
+    .agenda-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+      gap: 2rem;
+    }
+
+    .agenda-card {
+      background: white;
+      border-radius: 32px;
+      padding: 1.8rem;
+      transition: 0.2s;
+      box-shadow: 0 8px 18px rgba(0,0,0,0.03);
+      border: 1px solid #f0e2d2;
+    }
+
+    .agenda-card:hover {
+      transform: translateY(-4px);
+      box-shadow: 0 18px 28px rgba(0,0,0,0.08);
+    }
+
+    .agenda-icon {
+      font-size: 2.5rem;
+      margin-bottom: 1rem;
+    }
+
+    .agenda-card h3 {
+      font-size: 1.6rem;
+      margin-bottom: 1rem;
+      font-weight: 700;
+      color: #b6450a;
+    }
+
+    .agenda-card p {
+      margin-bottom: 1rem;
+      color: #2b4a3a;
+    }
+
+    .impact-tag {
+      display: inline-block;
+      background: #eae2d4;
+      border-radius: 50px;
+      padding: 0.2rem 1rem;
+      font-size: 0.75rem;
+      font-weight: 700;
+      color: #a54107;
+      margin-top: 0.5rem;
+    }
+
+    .priorities {
+      background: #fcf9f4;
+    }
+
+    .priority-list {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 2rem;
+      margin-top: 1rem;
+    }
+
+    .priority-item {
+      background: white;
+      padding: 1.5rem;
+      border-radius: 24px;
+      border-left: 6px solid #c4450c;
+    }
+
+    .bio-wrap {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 2rem;
+      align-items: center;
+      background: #fef9f2;
+      border-radius: 48px;
+      padding: 2rem;
+    }
+
+    .bio-text {
+      flex: 2;
+    }
+
+    .bio-quote {
+      font-style: italic;
+      border-left: 4px solid #c4450c;
+      padding-left: 1.5rem;
+      margin: 1.5rem 0;
+      font-weight: 500;
+    }
+
+    .cta-section {
+      background: linear-gradient(115deg, #1e3c2c 0%, #2a4a2f 100%);
+      color: white;
+      text-align: center;
+      border-radius: 48px;
+      margin: 2rem 0 1rem;
+      padding: 3rem 2rem;
+    }
+
+    .cta-section h2 {
+      font-size: 2rem;
+      margin-bottom: 1rem;
+    }
+
+    footer {
+      background: #1b2a26;
+      color: #cfd8d4;
+      padding: 2.5rem 0 2rem;
+      margin-top: 3rem;
+    }
+
+    .footer-flex {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      gap: 2rem;
+    }
+
+    .social-icons a {
+      color: #ddb582;
+      text-decoration: none;
+      margin-right: 1.2rem;
+      font-weight: 500;
+    }
+
+    .copyright {
+      text-align: center;
+      margin-top: 2.5rem;
+      padding-top: 1.5rem;
+      border-top: 1px solid #3f534e;
+      font-size: 0.85rem;
+    }
+
+    @media (max-width: 780px) {
+      .hero-content h1 {
+        font-size: 2.3rem;
+      }
+      .nav-flex {
+        flex-direction: column;
+      }
+      .nav-links {
+        justify-content: center;
+        gap: 1.2rem;
+      }
+      .section-title {
+        font-size: 1.8rem;
+      }
+    }
+  </style>
+</head>
+<body>
+
+<header class="navbar">
+  <div class="container nav-flex">
+    <div class="logo">
+      <h1>Patrick Napion</h1>
+      <p>MP · Turkana North · 2027</p>
+    </div>
+    <div class="nav-links">
+      <a href="#home">Home</a>
+      <a href="#vision">Vision</a>
+      <a href="#agenda-people">Agenda</a>
+      <a href="#about">About</a>
+      <a href="#support" class="btn-outline btn" style="padding: 0.5rem 1.2rem;">Join Movement</a>
+    </div>
+  </div>
+</header>
+
+<main>
+  <section id="home" class="hero">
+    <div class="container hero-grid">
+      <div class="hero-content">
+        <div class="hero-badge">🇰🇪 Turkana North Rising · 2027</div>
+        <h1>Honorable <span class="hero-highlight">Patrick Napion</span><br>For MP Turkana North 2027</h1>
+        <p class="hero-sub">A people-centered agenda: water, security, livelihoods & dignity for every family from Lokitaung to Todonyang.</p>
+        <div style="display: flex; gap: 1rem; flex-wrap: wrap;">
+          <a href="#agenda-people" class="btn">📋 The People's Agenda →</a>
+          <a href="#support" class="btn-outline btn">Support Campaign</a>
+        </div>
+        <p style="margin-top: 1.8rem; font-size: 0.85rem;">✨ "My agenda is your voice — together we transform Turkana North."</p>
+      </div>
+      <div class="hero-image">
+        <div class="avatar-placeholder">
+          🦁🤝
+          <span>Hon. Patrick Napion</span>
+          <small>Servant Leader</small>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="vision">
+    <div class="container">
+      <h2 class="section-title">Vision & Mission</h2>
+      <div class="cards-grid">
+        <div class="card">
+          <div class="card-icon">🌟</div>
+          <h3>Our Vision</h3>
+          <p>A Turkana North where water flows, children learn, families are healthy, and every pastoralist & farmer thrives with dignity and opportunity.</p>
+        </div>
+        <div class="card">
+          <div class="card-icon">🤝</div>
+          <h3>Our Mission</h3>
+          <p>To deliver practical solutions: boreholes, schools, markets, peace forums & youth skills — through transparent and accountable leadership.</p>
+        </div>
+        <div class="card">
+          <div class="card-icon">⚖️</div>
+          <h3>Core Values</h3>
+          <p>Integrity · Listening · Inclusivity · Results. Napion's agenda is built from village dialogues and grassroots priorities.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== THE PEOPLE'S AGENDA (enhanced for Turkana North) ========= -->
+  <section id="agenda-people" style="background: #fffaf0;">
+    <div class="container">
+      <h2 class="section-title">📢 Agenda for the People of Turkana North</h2>
+      <div class="agenda-showcase">
+        <div class="agenda-intro">
+          🗣️ "This is not just a manifesto — it's a contract with every village, every family, every future. Below are my concrete pledges for 2027-2032."
+        </div>
+        <div class="agenda-grid">
+          <div class="agenda-card">
+            <div class="agenda-icon">💧🚰</div>
+            <h3>Water For All</h3>
+            <p>Drill 20 new boreholes & rehabilitate 15 existing water pans. Construct sand dams along seasonal rivers. Reduce walking distance for water to under 2km. Every livestock route to have a water point.</p>
+            <span class="impact-tag">✔️ Impact: 50,000+ residents & 200K livestock</span>
+          </div>
+          <div class="agenda-card">
+            <div class="agenda-icon">📚🎓</div>
+            <h3>Quality Education & Youth Futures</h3>
+            <p>Build 5 modern ECD centres, equip secondary schools with labs, launch "Napion Bright Future" bursary for 1,000 students. Establish a vocational training hub in Lokitaung for mechanics, masonry & ICT.</p>
+            <span class="impact-tag">✔️ Youth skills = local jobs</span>
+          </div>
+          <div class="agenda-card">
+            <div class="agenda-icon">🏥🩺</div>
+            <h3>Healthcare Access & Mobile Clinics</h3>
+            <p>Upgrade 3 dispensaries to health centres, deploy 2 mobile clinic units reaching remote areas like Todonyang, Illele Triangle. Maternal & child health priority: free delivery kits and ambulance network.</p>
+            <span class="impact-tag">✔️ No mother left behind</span>
+          </div>
+          <div class="agenda-card">
+            <div class="agenda-icon">🛣️🚛</div>
+            <h3>Roads & Market Connectivity</h3>
+            <p>Gravel & maintain 100km of feeder roads linking villages to trading centers. Push for tarmacking of Kakuma - Lokitaung road. Establish weekly livestock markets with veterinary services.</p>
+            <span class="impact-tag">✔️ Boost trade & reduce post-harvest loss</span>
+          </div>
+          <div class="agenda-card">
+            <div class="agenda-icon">🌾🐪</div>
+            <h3>Pastoralist Economy & Climate Resilience</h3>
+            <p>Drought early warning systems, fodder production schemes, livestock insurance & cooperatives. Introduce drought-resistant crops near Kerio. Support women beadwork & leather cooperatives.</p>
+            <span class="impact-tag">✔️ Build wealth from local resources</span>
+          </div>
+          <div class="agenda-card">
+            <div class="agenda-icon">🕊️🤲</div>
+            <h3>Peace & Security for Border Communities</h3>
+            <p>Strengthen community peace committees, cross-border dialogues with neighbours (South Sudan, Uganda), equip Nyumba Kumi, and secure grazing corridors to reduce conflict.</p>
+            <span class="impact-tag">✔️ Lasting peace = development</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- additional priorities summary -->
+  <section class="priorities">
+    <div class="container">
+      <h2 class="section-title">Immediate Priorities: First 100 Days</h2>
+      <div class="priority-list">
+        <div class="priority-item">
+          <h4>⚡ Emergency Water Response</h4>
+          <p>Repair broken boreholes in 5 wards within first 30 days, launch water trucking subsidy for drought hotspots.</p>
+        </div>
+        <div class="priority-item">
+          <h4>📈 Youth Enterprise Fund</h4>
+          <p>Seed capital for youth-led businesses (boda boda, agrovet, tailoring) — low interest, accessible from ward level.</p>
+        </div>
+        <div class="priority-item">
+          <h4>👩‍🌾 Women's Table Banking</h4>
+          <p>Roll out savings & loan circles in 30 villages, each matched with startup capital for small trade.</p>
+        </div>
+        <div class="priority-item">
+          <h4>📡 Digital Access & Public WiFi</h4>
+          <p>Install community WiFi hotspots in 4 major trading centres to support e-learning and mobile money services.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="about">
+    <div class="container">
+      <h2 class="section-title">Hon. Patrick Napion: A Leader Who Listens</h2>
+      <div class="bio-wrap">
+        <div class="bio-text">
+          <h3>Rooted in Turkana North, Guided by the People</h3>
+          <p>Born in Lokitaung, Patrick Napion has spent 15 years working as a community development facilitator, peace mediator and education advocate. He has walked the terrain from Kalokol to the shores of Lake Turkana, understanding that genuine change must be crafted with local hands.</p>
+          <p>Patrick is widely recognized for spearheading the "Turkana North Water and Pasture Initiative" that helped communities survive severe droughts. His transparent leadership has earned the trust of elders, women, and the youth who see him as a bridge between tradition and modern progress.</p>
+          <div class="bio-quote">
+            "I don't make promises from Nairobi — I make them from your manyattas and marketplaces. My agenda is the voice of every Turkana North resident."
+          </div>
+          <p><strong>🏛️ Endorsed by over 50 village elders & 120 youth groups</strong> — this campaign is a movement of the people, for the people.</p>
+        </div>
+        <div class="hero-image" style="flex: 0.7; background: #e1cfbb; margin: 0; min-width: 200px;">
+          <img src="images/patrick-napion-profile.jpg" alt="Hon. Patrick Napion" style="width: 100%; height: 100%; object-fit: cover; border-radius: 36px;">
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="support">
+    <div class="container">
+      <div class="cta-section">
+        <h2>Join the Napion Movement for Turkana North 2027</h2>
+        <p>Your support — whether time, resources, or voice — turns this agenda into reality. Let's build a constituency of hope.</p>
+        <a href="#" class="btn" style="background: #ffbc6e; color: #2d3e3f;">Volunteer / Donate →</a>
+        <p style="margin-top: 1.5rem; font-size: 0.9rem;">📢 #NapionForMP2027 | #TurkanaNorthAgenda | #WaterJobsPeace</p>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="container">
+    <div class="footer-flex">
+      <div class="footer-col">
+        <h3 style="color:#f2cf9b;">Hon. Patrick Napion</h3>
+        <p>Campaign for Member of Parliament</p>
+        <p>Turkana North Constituency, 2027</p>
+        <p>📧 patrick@napioncampaign.co.ke</p>
+        <p>📞 +254 712 345 678</p>
+      </div>
+      <div class="footer-col">
+        <h4 style="color:#f2cf9b;">Agenda Hotlinks</h4>
+        <p><a href="#agenda-people" style="color:#ddb582; text-decoration:none;">Water For All</a></p>
+        <p><a href="#agenda-people" style="color:#ddb582; text-decoration:none;">Education & Youth</a></p>
+        <p><a href="#agenda-people" style="color:#ddb582; text-decoration:none;">Healthcare & Clinics</a></p>
+        <p><a href="#support" style="color:#ddb582; text-decoration:none;">Get Involved</a></p>
+      </div>
+      <div class="footer-col">
+        <h4 style="color:#f2cf9b;">Campaign HQ</h4>
+        <p>Lokitaung Town, next to market center</p>
+        <p>Turkana North, Kenya</p>
+        <div class="social-icons">
+          <a href="#">Facebook</a>
+          <a href="#">Twitter/X</a>
+          <a href="#">Instagram</a>
+          <a href="#">WhatsApp</a>
+        </div>
+      </div>
+    </div>
+    <div class="copyright">
+      © 2025 | Patrick Napion for MP Turkana North 2027 | Agenda for the People — Authorised by the Napion Campaign Secretariat, Lokitaung.
+    </div>
+  </div>
+</footer>
+
+<script>
+  document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+    anchor.addEventListener('click', function(e) {
+      const href = this.getAttribute('href');
+      if (href === "#" || href === "") return;
+      const targetElement = document.querySelector(href);
+      if (targetElement) {
+        e.preventDefault();
+        targetElement.scrollIntoView({
+          behavior: 'smooth',
+          block: 'start'
+        });
+      }
+    });
+  });
+  console.log("🇰🇪 Patrick Napion | Agenda for Turkana North people — Water, Education, Health, Peace, Livelihoods.");
+</script>
+</body>
+</html>
